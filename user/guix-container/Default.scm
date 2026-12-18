@@ -35,7 +35,4 @@
    "pkg-config"
    "tar"
    "gzip"
-   ;; cg-sim
-   "graphviz"
-   "python-pygraphviz"
    ))

@@ -18,4 +18,5 @@
    "which"
    "less"
    "glibc-locales"
+   "git"
    ))
