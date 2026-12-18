@@ -1,5 +1,13 @@
 # Enable Python UV: Default Profile
 source $USER_PYTHON_ENV_DIR/Default/bin/activate
+uv() {
+    "$HOME/.guix-home/profile/bin/uv" "$@"
+}
+
+uvx() {
+    "$HOME/.guix-home/profile/bin/uvx" "$@"
+}
+
 
 # Marimo
 marimo() {

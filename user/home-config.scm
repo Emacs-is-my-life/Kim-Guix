@@ -455,6 +455,8 @@ fi
                      ("dunst/dunstrc" ,(local-file "./files/dunstrc"))
                      ("qutebrowser/config.py" ,(local-file "./files/config.py"))
                      ("ipython/profile_default/startup/10-nopager.py" ,(local-file "./files/10-nopager.py"))
+					 ("marimo/marimo.toml" ,(local-file "./files/marimo.toml"))
+					 ("marimo/marimo-custom.css" ,(local-file "./files/marimo-custom.css"))
                      ("isyncrc" ,(local-file "./.temp/isyncrc"))))
 
    (service home-shepherd-service-type)
